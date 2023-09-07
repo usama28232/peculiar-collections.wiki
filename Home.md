@@ -34,7 +34,4 @@ In GO-lang, a map of struct does not guarantees insertion order while iterating 
 While I was at it, I felt the need to use some generics to make it a more useable solution for better usage
 
 
-
-### Feel free to edit/expand/explore this repository
-
-For feedback and queries, reach me on LinkedIn [here](https://www.linkedin.com/in/usama28232/?original_referer=)
+Hope that helps...
