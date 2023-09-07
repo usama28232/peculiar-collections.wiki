@@ -25,7 +25,7 @@ Here is a quick summary of what peculiar-list offers
 
 
 
-## peculiar-list Usage
+## peculiar-list usage
 
 To create a new slice instance for string
 
@@ -96,5 +96,5 @@ This will populate newList variable with filtered items if provided condition is
 ...
 
 
-
+If you are looking for key value pair collection, here is [Peculiar-Map wiki](https://github.com/usama28232/peculiar-collections/wiki/peculiar%E2%80%90map)
 
