@@ -40,6 +40,8 @@ To create a new linked-list instance for int
 linkedList:= peculiar.NewLinkedList[int]()
 ```
 
+## Adding Values
+
 To add values into linked-list
 
 ```
@@ -64,19 +66,24 @@ err1 := linkedList.AddBeforeValue(3, itm2) // adds value before first occurrence
 err2 := linkedList.AddAfterValue(4, itm4) // // adds value after first occurrence of '4'
 ```
 
+## Removing Values
+
 To remove value from linked-list
 
 ```
 linkedList.RemoveByValue(3)
 ```
 
-To find a value in linked-list
+## Getting Values
+
+To get a value from a linked-list
 
 ```
 item, err := linkedList.Find(3)
 ```
 
 Above code returns value not found error if specified value does not exists in linked-list
+
 
 If you are looking for key value pair collection, here is [Peculiar-Map wiki](https://github.com/usama28232/peculiar-collections/wiki/peculiar%E2%80%90map)
 
