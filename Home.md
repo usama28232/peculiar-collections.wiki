@@ -5,10 +5,11 @@
 
 This repository is designed to centralize collection implementations with most commonly used functionalities to remove redundancy of code and provide fine grained control over general operations
 
-**Peculiar-Collections v1.0.2** provides following implementations
+**Peculiar-Collections v1.0.4** provides following implementations
 
 * `Peculiar-Map` - is an implementation of Map which preserves insertion order while using struct and exposes general functions for re-usability
 * `Peculiar-List` - is an implementation of slice/list which exposes general functions for re-usability
+* `Peculiar-Linked-List` - is an implementation of Linked-List with some general functions
 
 #### NOTE: This repository requires GO Version >= 1.18
 
